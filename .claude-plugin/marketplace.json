@@ -1,0 +1,8 @@
+{
+  "name": "resume-machine",
+  "description": "Resume Machine for Claude Code",
+  "owner": { "name": "Ahmed Ginawi Nassar" },
+  "plugins": [
+    { "name": "resume-machine", "source": "./", "description": "Turns a folder of career documents into an ATS-readable Word resume, using only facts the documents support." }
+  ]
+}

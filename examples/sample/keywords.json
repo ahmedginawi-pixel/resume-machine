@@ -1,0 +1,14 @@
+{
+  "target_title": "Business Analyst",
+  "company": "",
+  "source": "title",
+  "keywords": [
+    { "term": "business requirements", "weight": "must", "supported": true, "fact": "Northwind: wrote the business requirements" },
+    { "term": "process mapping", "weight": "must", "supported": true, "fact": "Northwind: mapped 14 warehouse processes" },
+    { "term": "user acceptance testing", "weight": "must", "supported": true, "fact": "Northwind: took part in user acceptance testing" },
+    { "term": "SQL", "weight": "must", "supported": false, "fact": "" },
+    { "term": "Excel", "weight": "nice", "supported": true, "fact": "Northwind: weekly stock report" },
+    { "term": "Visio", "weight": "nice", "supported": true, "fact": "Northwind: maps drawn in Visio" },
+    { "term": "supplier management", "weight": "nice", "supported": true, "fact": "Harbour: 25 suppliers" }
+  ]
+}

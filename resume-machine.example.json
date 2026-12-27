@@ -1,0 +1,11 @@
+{
+  "source_dir": "career-documents",
+  "output_dir": "outputs/resume-machine",
+  "voice_sample": "",
+  "paper": "auto",
+  "max_pages": 2,
+  "allow_years_count": true,
+  "never_claim": [],
+  "private_names": [],
+  "colors": { "heading": "0C1D3B", "rule": "C9A96E" }
+}

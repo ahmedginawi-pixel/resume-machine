@@ -1,0 +1,20 @@
+{
+  "name": "resume-writing-machine",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "vendor": "node tools/vendor.mjs",
+    "test": "node --test test/*.test.mjs",
+    "local": "node tools/local-server.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@tesseract.js-data/eng": "^1.0.0",
+    "docx": "^9.21.0",
+    "esbuild": "^0.28.2",
+    "fflate": "^0.8.4",
+    "pdfjs-dist": "^6.5.438",
+    "tesseract.js": "^7.0.0",
+    "wrangler": "^4.177.0"
+  }
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Resume Writing Machine</title><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/app.css"></head>
+<body>
+<header><div class="wrap"><h1>Resume Writing Machine</h1><p>Give it a folder of resumes, certificates and achievements. It writes a Word resume from what it finds, and only from that.</p></div></header>
+<main class="wrap">
+<p id="error" class="error" role="alert" hidden></p>
+
+<form id="setup">
+  <div class="cols">
+    <section>
+      <h2>Your folder</h2>
+      <p>Resumes, certificates, degrees, transcripts, projects, awards. PDF, Word (.docx), text or images. Scans work too.</p>
+      <button type="button" id="pick" class="big">Choose a folder</button>
+      <input id="pickFallback" type="file" multiple hidden>
+      <p id="picked" class="status" aria-live="polite">No folder chosen yet.</p>
+      <p id="saveNote" class="small"></p>
+    </section>
+    <section>
+      <h2>Target job <span>optional</span></h2>
+      <label for="title">Job title</label><input id="title" maxlength="120" placeholder="Senior Business Analyst">
+      <label for="advert">Job advert</label><textarea id="advert" rows="7" maxlength="15000" placeholder="Paste the full advert here for the closest match."></textarea>
+    </section>
+  </div>
+  <details><summary>Voice, length and page size</summary>
+    <div class="cols">
+      <div><label for="voice">Something you wrote yourself</label><textarea id="voice" rows="5" maxlength="6000" placeholder="An email or a post, a few paragraphs. The resume will follow how you write."></textarea>
+      <p class="small">Or put a file named "voice" or "writing sample" in the folder.</p></div>
+      <div><label for="pages">Longest it may run</label><select id="pages"><option value="1">1 page</option><option value="2" selected>2 pages</option><option value="3">3 pages</option></select>
+      <label for="size">Page size</label><select id="size"><option value="auto" selected>Match my location</option><option value="a4">A4</option><option value="letter">US Letter</option></select>
+      <label class="check"><input type="checkbox" id="fresh"> Read every file again, even if nothing changed</label></div>
+    </div>
+  </details>
+  <button class="go" id="go" disabled>Write my resume</button>
+  <p class="small">Your files are opened on this device and are never uploaded. The text inside them is sent to Cloudflare's AI service to write the resume. This app keeps no copy.</p>
+</form>
+
+<section id="work" hidden>
+  <h2 id="workTitle" tabindex="-1">Working</h2>
+  <ol id="stages"></ol>
+  <details id="filesBox" open><summary>Files</summary><ul id="files"></ul></details>
+</section>
+
+<form id="ask" hidden>
+  <h2 tabindex="-1">Check these before I write</h2>
+  <p>Your contact details as your files show them, then what the files leave out. Leave a box empty to skip it. Skipped points are left out of the resume, never guessed.</p>
+  <div id="questions"></div>
+  <button class="go">Continue</button>
+</form>
+
+<section id="done" hidden>
+  <div class="donehead"><div><h2 id="doneTitle" tabindex="-1"></h2><p id="saved"></p></div>
+  <div class="actions"><button type="button" id="dlWord">Download Word file</button><button type="button" id="dlZip" class="quiet">Download everything (.zip)</button><button type="button" id="again" class="quiet">Another job, same folder</button></div></div>
+  <ul id="facts"></ul>
+  <div role="tablist" id="tabs"></div>
+  <div id="panel" role="tabpanel" tabindex="0"></div>
+</section>
+</main>
+<script type="module" src="/js/main.js"></script>
+</body></html>

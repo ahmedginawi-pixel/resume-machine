@@ -1,0 +1,10 @@
+{
+  "name": "resume-machine",
+  "description": "Turns a folder of career documents into an ATS-readable Word resume, a LinkedIn pack and a plain-text version, using only facts the documents support.",
+  "version": "1.0.0",
+  "author": { "name": "Ahmed Ginawi Nassar" },
+  "homepage": "https://github.com/ahmedginawi-pixel/resume-machine",
+  "repository": "https://github.com/ahmedginawi-pixel/resume-machine",
+  "license": "MIT",
+  "keywords": ["resume", "cv", "ats", "linkedin", "job-search"]
+}

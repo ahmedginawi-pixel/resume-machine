@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+.wrangler/
+.dev.vars
+.env*
+# Personal: never commit your own career data
+/outputs/
+/resume-machine.json

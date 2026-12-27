@@ -1,0 +1,11 @@
+{
+  "name": "resume-machine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Turns a folder of career documents into an ATS-readable Word resume, using only facts the documents support.",
+  "author": "Ahmed Ginawi Nassar",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test/skill.test.mjs web-app/test/engine.test.mjs" }
+}
